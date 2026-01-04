@@ -1,0 +1,12 @@
+{
+    "proxy": {
+        "description": "代理地址 (如 http://127.0.0.1:7890)",
+        "type": "string",
+        "default": ""
+    },
+    "blur_level": {
+        "description": "图片打码程度 (0=不打码, 数值越大越模糊)",
+        "type": "int",
+        "default": 0
+    }
+}
